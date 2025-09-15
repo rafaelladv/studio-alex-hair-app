@@ -48,6 +48,10 @@ npm start
 ![Tela de Login](docs/prints/login.png) <br>
 ![Tela de Agendamento](docs/prints/agendamento.png)
 
+## 📄 Documentos do Projeto
+- [Projeto Completo (Word)](docs/ProjetoSalão.docx)
+- [Banner de Apresentação (PDF)](docs/BannerMobile.pdf)
+
 ## 📌 Trabalhos futuros
 
 - Envio de promoções e lembretes automáticos
