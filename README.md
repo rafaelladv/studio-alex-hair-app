@@ -45,12 +45,12 @@ npm start
 
 ## 📱 Telas do Aplicativo
 
-![Tela de Login](docs/prints/tela+de+login.png) <br>
-![Tela de Agendamento](docs/prints/tela+de+agendamento.png)
+![Tela Inicial](docs/prints/TelaInicial.png) 
+![Tela de Agendamento](docs/prints/TelaDeAgendamento.png)
 
 ## 📄 Documentos do Projeto
 - [Projeto Completo (pdf)](docs/ProjetoSalão.pdf)
-- [Banner de Apresentação (PDF)](docs/BANNER_MOBILE+cliente.pdf)
+- [Banner de Apresentação (pdf)](docs/BannerMobileCliente.pdf)
 
 ## 📌 Trabalhos futuros
 
